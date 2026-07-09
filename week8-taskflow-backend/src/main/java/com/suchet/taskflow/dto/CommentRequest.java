@@ -1,0 +1,12 @@
+package com.suchet.taskflow.dto;
+
+import jakarta.validation.constraints.NotBlank;
+import lombok.Data;
+
+@Data
+public class CommentRequest {
+
+    @NotBlank
+    private String message;
+
+}

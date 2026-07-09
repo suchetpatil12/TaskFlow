@@ -1,0 +1,19 @@
+# Backend
+week8-taskflow-backend/target/
+week8-taskflow-backend/uploads/
+
+# Frontend
+week8-taskflow-frontend/node_modules/
+week8-taskflow-frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+
+# Environment
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
