@@ -10,7 +10,8 @@ The application enables users to securely manage tasks, monitor progress through
 
 ### Dashboard
 
-> Add your dashboard screenshot here.
+<img width="1897" height="957" alt="image" src="https://github.com/user-attachments/assets/f2949807-6689-4c00-aed0-758ed1ae9034" />
+
 
 ### Task Management
 
@@ -18,7 +19,8 @@ The application enables users to securely manage tasks, monitor progress through
 
 ### Swagger API
 
-> Add your Swagger UI screenshot here.
+<img width="1891" height="883" alt="image" src="https://github.com/user-attachments/assets/2aea49d9-0bbd-4a16-8e84-a54ead2549b8" />
+
 
 ---
 
